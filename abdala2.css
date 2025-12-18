@@ -1,0 +1,28 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: #181818;
+    background-image: url(index\ \(5\).jpg);
+}
+.x{
+    columns: 3;
+    gap: 20px; 
+    padding: 50px 100px;
+}
+.x img{
+    margin-top: 10px;
+    width: 100%;
+    height: auto;
+    border: 2px solid whitesmoke;
+    border-radius: 10px;
+    transition: 1.5s ease;
+}
+.x img:hover{
+    scale: 1.05;
+}
+.x:has(img:hover) img:not(:hover)
+{
+    filter: blur(10px);
+}
